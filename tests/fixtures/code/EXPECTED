@@ -108,6 +108,7 @@ api/random_tokens.py:6 code.insecure-random
 api/random_tokens.py:7 code.insecure-random
 api/random_tokens.py:8 code.insecure-random
 api/random_tokens.py:9 code.insecure-random
+api/random_tokens.py:14 code.insecure-random
 api/sqli_concat.go:1 code.sql-injection
 api/sqli_concat.go:2 code.sql-injection
 api/sqli_concat.go:3 code.sql-injection
