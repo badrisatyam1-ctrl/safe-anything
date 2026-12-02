@@ -1,4 +1,8 @@
 api/Repo.kt:1 code.sql-injection
+api/redirect_frameworks.py:2 code.open-redirect
+api/redirect_frameworks.py:5 code.open-redirect
+api/redirect_frameworks.py:8 code.open-redirect
+api/redirect_frameworks.py:11 code.open-redirect
 api/Repo.kt:2 code.sql-injection
 api/Repo.scala:1 code.sql-injection
 api/Repo.scala:2 code.sql-injection
