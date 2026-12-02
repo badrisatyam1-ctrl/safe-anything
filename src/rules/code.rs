@@ -713,7 +713,9 @@ pub static RULES: &[Rule] = &[
         Medium,
         js_py,
         r"(?:(?:\b|_)(?i:token|secret|password|nonce|salt|session|otp|api_?key)|[a-z](?:Token|Secret|Password|Nonce|Salt|Session|Otp|Key))\w*\s*[:=][^\n]*(?:Math\.random\(\)|random\.(?:random|randint|choice|choices|sample|randrange|getrandbits)\()",
-        None,
+        Some(
+            r"^\w*?(?:_|[a-z])(?i:count|len|length|size|timeout|delay|ttl|interval|retries|attempts|limit|index|idx|expiry|expires|lifetime|duration|seconds|secs|minutes|hours|days)\s*[:=]"
+        ),
         "A secret value is made with a non-cryptographic random generator, which can be predicted.",
         "Use crypto.randomUUID() / crypto.getRandomValues() in JS, or the secrets module in Python."
     ),

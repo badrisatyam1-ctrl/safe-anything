@@ -2,7 +2,10 @@
 
 ## Unreleased
 
-- `code.insecure-random` now covers Python `choices`, `sample`, `randrange`, and `getrandbits` calls.
+- Code: `code.insecure-random` now also catches Python's `random.choices`, `random.sample`,
+  `random.randrange` and `random.getrandbits`. `secrets.choice` and `random.SystemRandom()` stay
+  quiet, and so do names for a count, length, size, timeout or expiry such as
+  `password_length` or `session_timeout` (#299 by @badrisatyam1-ctrl).
 
 - Agent: `agent.hidden-unicode` now flags a zero-width joiner (`U+200D`) next to a digit or a
   Latin, Greek, Cyrillic, Armenian, Georgian, Hebrew, Chinese, Japanese or Korean letter, and two
