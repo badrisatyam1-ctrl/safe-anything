@@ -7,6 +7,11 @@
   to `False` (module setting, `app.config[...]`, `config.update(...)` or a dict).
   `CSRF_COOKIE_HTTPONLY = False`, Django's default, stays quiet (#297 by @badrisatyam1-ctrl).
 
+- Code: `code.open-redirect` now flags Django's `HttpResponseRedirect` and
+  `HttpResponsePermanentRedirect` and Starlette and FastAPI's `RedirectResponse` (also with
+  `url=` or `redirect_to=`) when the target comes from the request. Fixed paths stay quiet
+  (#298 by @badrisatyam1-ctrl).
+
 - Code: `code.insecure-random` now also catches Python's `random.choices`, `random.sample`,
   `random.randrange` and `random.getrandbits`. `secrets.choice` and `random.SystemRandom()` stay
   quiet, and so do names for a count, length, size, timeout or expiry such as
