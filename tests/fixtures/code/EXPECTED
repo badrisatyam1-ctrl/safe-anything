@@ -1,4 +1,10 @@
 api/Repo.kt:1 code.sql-injection
+api/django_cookie.py:1 code.insecure-cookie
+api/django_cookie.py:2 code.insecure-cookie
+api/django_cookie.py:3 code.insecure-cookie
+api/django_cookie.py:5 code.insecure-cookie
+api/django_cookie.py:6 code.insecure-cookie
+api/django_cookie.py:7 code.insecure-cookie
 api/Repo.kt:2 code.sql-injection
 api/Repo.scala:1 code.sql-injection
 api/Repo.scala:2 code.sql-injection

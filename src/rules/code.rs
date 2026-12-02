@@ -685,7 +685,7 @@ pub static RULES: &[Rule] = &[
         "code.insecure-cookie",
         Low,
         js_py,
-        r"\b(?:httpOnly|httponly|secure)\s*[:=]\s*(?:false|False)\b",
+        r"\b(?:httpOnly|httponly|secure)\s*[:=]\s*(?:false|False)\b|\b(?:SESSION|CSRF)_COOKIE_(?:SECURE|HTTPONLY)\s*[:=]\s*(?:false|False)\b",
         None,
         "A cookie is set without HttpOnly or Secure, so scripts or plain HTTP can read it.",
         "Set httpOnly: true and secure: true (and sameSite) on session cookies."

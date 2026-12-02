@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- `code.insecure-cookie` now recognizes insecure Django and Flask session/CSRF cookie settings.
+
 - Agent: `agent.hidden-unicode` now flags a zero-width joiner (`U+200D`) next to a digit or a
   Latin, Greek, Cyrillic, Armenian, Georgian, Hebrew, Chinese, Japanese or Korean letter, and two
   joiners in a row. Emoji sequences (families, flags, skin tones, `U+FE0F`) and the joiner in
