@@ -685,10 +685,19 @@ pub static RULES: &[Rule] = &[
         "code.insecure-cookie",
         Low,
         js_py,
-        r"\b(?:httpOnly|httponly|secure)\s*[:=]\s*(?:false|False)\b|\b(?:SESSION|CSRF)_COOKIE_(?:SECURE|HTTPONLY)\s*[:=]\s*(?:false|False)\b",
+        r"\b(?:httpOnly|httponly|secure)\s*[:=]\s*(?:false|False)\b",
         None,
         "A cookie is set without HttpOnly or Secure, so scripts or plain HTTP can read it.",
         "Set httpOnly: true and secure: true (and sameSite) on session cookies."
+    ),
+    rule!(
+        "code.insecure-cookie",
+        Low,
+        py,
+        r#"\b(?:SESSION_COOKIE_(?:SECURE|HTTPONLY)|CSRF_COOKIE_SECURE)['"]?\]?\s*(?::\s*bool\s*)?[:=]\s*False\b"#,
+        None,
+        "A cookie is set without HttpOnly or Secure, so scripts or plain HTTP can read it.",
+        "Set SESSION_COOKIE_SECURE, SESSION_COOKIE_HTTPONLY and CSRF_COOKIE_SECURE to True outside local development."
     ),
     rule!(
         "code.jwt-none",
