@@ -2,7 +2,10 @@
 
 ## Unreleased
 
-- `code.open-redirect` now recognizes Django and Starlette/FastAPI response redirects fed by request values.
+- Code: `code.open-redirect` now flags Django's `HttpResponseRedirect` and
+  `HttpResponsePermanentRedirect` and Starlette and FastAPI's `RedirectResponse` (also with
+  `url=`) when the target comes from the request. Fixed paths stay quiet (#298 by
+  @badrisatyam1-ctrl).
 
 - Agent: `agent.hidden-unicode` now flags a zero-width joiner (`U+200D`) next to a digit or a
   Latin, Greek, Cyrillic, Armenian, Georgian, Hebrew, Chinese, Japanese or Korean letter, and two

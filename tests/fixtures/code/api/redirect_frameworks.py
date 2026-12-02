@@ -15,3 +15,9 @@ def fixed_django(request):
 
 def fixed_fastapi(request):
     return RedirectResponse(url="/")
+
+def same_page(request):
+    return HttpResponseRedirect(request.path)
+
+async def named_route(request):
+    return RedirectResponse(request.url_for("home"))
