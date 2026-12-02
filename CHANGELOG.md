@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Code: `code.insecure-cookie` now flags Django and Flask settings that turn cookie protection
+  off in Python: `SESSION_COOKIE_SECURE`, `SESSION_COOKIE_HTTPONLY` and `CSRF_COOKIE_SECURE` set
+  to `False` (module setting, `app.config[...]`, `config.update(...)` or a dict).
+  `CSRF_COOKIE_HTTPONLY = False`, Django's default, stays quiet (#297 by @badrisatyam1-ctrl).
+
 - Code: `code.insecure-random` now also catches Python's `random.choices`, `random.sample`,
   `random.randrange` and `random.getrandbits`. `secrets.choice` and `random.SystemRandom()` stay
   quiet, and so do names for a count, length, size, timeout or expiry such as
