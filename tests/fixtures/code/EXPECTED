@@ -1,4 +1,9 @@
 api/Repo.kt:1 code.sql-injection
+api/random_tokens.py:5 code.insecure-random
+api/random_tokens.py:6 code.insecure-random
+api/random_tokens.py:7 code.insecure-random
+api/random_tokens.py:8 code.insecure-random
+api/random_tokens.py:9 code.insecure-random
 api/Repo.kt:2 code.sql-injection
 api/Repo.scala:1 code.sql-injection
 api/Repo.scala:2 code.sql-injection
