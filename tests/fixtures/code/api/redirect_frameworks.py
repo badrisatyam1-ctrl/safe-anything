@@ -21,3 +21,15 @@ def same_page(request):
 
 async def named_route(request):
     return RedirectResponse(request.url_for("home"))
+
+def django_keyword(request):
+    return HttpResponseRedirect(redirect_to=request.GET["next"])
+
+async def status_first(request):
+    return RedirectResponse(status_code=302, url=request.query_params["next"])
+
+def view_args(request):
+    return redirect("profile", request.GET["id"])
+
+async def fixed_with_status(request):
+    return RedirectResponse(url="/", status_code=303)
